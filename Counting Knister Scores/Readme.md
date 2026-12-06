@@ -1,5 +1,5 @@
 # Puzzle
-**Counting Knister Scores** https://www.codingame.com/contribute/view/72780d5e64b4566c02997d2d5ae41d85c710d
+**Counting Knister Scores** https://www.codingame.com/training/easy/counting-knister-scores
 
 # Goal
 Knister is a dice game played on a 5×5 scorecard. Each round, two six-sided dice are rolled and the player writes their sum (a number from 2 to 12) in an empty cell. After 25 rounds the card is full and gets scored.
